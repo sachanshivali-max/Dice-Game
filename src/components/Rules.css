@@ -1,0 +1,16 @@
+.RulesContainer{
+      background-color: #fbf1f1;
+      padding: 20px;
+      max-width: 800px;
+      margin: 0 auto;
+      margin-top: 40px;
+      border-radius: 10px;
+}
+.RulesContainer h2{
+      font-size: 24px;
+      text-align: center;
+}
+.RulesContainer .text{
+      margin-top: 24px;
+      text-align: left;
+}

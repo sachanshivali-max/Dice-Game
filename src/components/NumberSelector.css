@@ -1,0 +1,27 @@
+.box {
+      height: 72px;
+      width: 72px;
+      border: 1px solid black;
+      display: grid;
+      place-items: center;
+      font-size: 24px;
+      font-weight: 700;
+      cursor: pointer;
+}
+.flex{
+      display: flex;
+      gap: 15px;
+      padding-right: 70px;
+}
+
+.mainbox p{
+      font-size: 24px;
+      font-weight: 700;
+      display: flex;
+      align-items: end;
+      flex-direction: column;
+      padding-right: 70px;
+}
+.error{
+      color: red;
+}
